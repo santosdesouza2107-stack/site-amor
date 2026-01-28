@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style/hearder2.css">
+    <!-- Estilos principais para manter mesmo visual/animações -->
+    <link rel="stylesheet" href="src/styles/styles.css">
+    <title>Presentinho</title>
+</head>
+<body>
+ 
+  <section id="testimonials">
+            <img src="src/images/dia.jpeg" id="testimonial_chef" alt="">
+
+            <div id="testimonials_content">
+                <h2 class="section-title">
+                   xx/08/2025
+                </h2>
+                <h3 class="section-subtitle">
+                   O que falar sobre 
+                   <h3 class="section-subtitle"> Nós?</h3>
+                </h3>
+
+                <div id="feedbacks">
+                    <div class="feedback">
+                        
+                        <div class="feedback-content">
+                           
+                            <p>
+                               Meu amor, hoje eu quero abrir meu coração e transformar tudo o que sinto por você em palavras.
+Desde que você entrou na minha vida, tudo ganhou mais cor, mais sentido e mais brilho.
+Você trouxe calma para meus dias difíceis e alegria para os meus dias comuns.
+Cada sorriso seu é como um abraço na alma, um lembrete de que o mundo ainda guarda coisas lindas.
+Eu te amo pelo que você é, pelo que se torna a cada dia e pelo que desperta em mim.
+
+A sua presença me inspira a ser melhor, a cuidar mais, a sentir mais profundamente.
+Quando você segura minha mão, eu sinto como se tudo ao redor não existisse.
+Quando você me olha, eu percebo que gostar de alguém sem ter medo é muito bom ainda mais quando esse alguém é você.
+Você é a minha coragem, a minha paz e meu estresse diário.
+Eu quero construir memórias com você, uma após a outra, até você entender que eu nunca vou te fazer nenhum mal, pelo contrário, quero estar nos momentos díficeis e nas suas conquistas por quanto tempo você permitir.
+
+Quero ser seu apoio nos dias difíceis, seu sorriso nos dias felizes e seu porto seguro sempre.
+Quero caminhar ao seu lado, aprender com você, celebrar com você, crescer com você.
+Você é minha parceira, minha amiga, minha caixinha de segredos e meu conforto.
+E cada gesto seu, por menor que pareça, me faz te amar ainda mais.
+O meu amor por você não cabe em um dia ou em um texto — ele cabe na vida inteira.
+
+Eu te prometo verdade, carinho, respeito e presença.
+Prometo valorizar cada momento ao seu lado, desde os simples até os extraordinários.
+Prometo te ouvir, te proteger, te admirar e te escolher todos os dias.
+Porque amar você é a melhor escolha que eu já fiz.
+E enquanto eu existir, meu amor vai existir também.
+
+Obrigada por ser quem você é e por compartilhar a vida comigo.
+Você transforma tudo ao redor e ilumina até os meus pensamentos.
+Eu te amo com força, com calma, com intensidade e com doçura.
+Eu te amo no hoje, no amanhã e em tudo.
+Você é meu amor, meu xuxu e minha princesinha.
+
+E se um dia faltar palavras, que você nunca duvide:
+Tu me faz gostar muito de amar, em cada batida, em cada sonho, em cada gesto.
+Eu te amo mais do que qualquer texto pode explicar.
+                            </p>
+                        </div>
+                    </div>
+
+                    
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <img src="src/images/wave.svg" alt="">
+
+    
+    </footer>
+    <!-- ScrollReveal: animações semelhantes às de index.html -->
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            if (window.ScrollReveal) {
+                ScrollReveal().reveal('#testimonials_content', {
+                    origin: 'left',
+                    duration: 1000,
+                    distance: '20%'
+                });
+
+                ScrollReveal().reveal('.feedback', {
+                    origin: 'right',
+                    duration: 1000,
+                    distance: '20%'
+                });
+
+                // animar a foto principal (testimonial_chef) da mesma forma que na index.html
+                ScrollReveal().reveal('#testimonial_chef', {
+                    origin: 'left',
+                    duration: 2500,
+                    distance: '20%'
+                });
+            }
+        });
+    </script>
+
+</body>
+</html>
